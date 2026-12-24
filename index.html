@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C-TECH Solutions | Front-End Developer Portfolio</title>
+  <link rel="icon" type="image/png" href="images/ctech-favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for a clean modern tech look -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== WELCOME SCREEN ===== -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <img src="images/ctech-logo.png" alt="C-TECH Solutions logo" class="welcome-logo" />
+    <div class="loading-dots" role="status" aria-label="Loading page">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- ===== HEADER / NAVIGATION BAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+      <img src="images/ctech-logo.png" alt="C-TECH Solutions" class="brand-logo" />
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Mobile hamburger menu button -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ===== HOME / HERO SECTION ===== -->
+  <section id="home" class="section hero">
+    <div class="hero-content reveal">
+      <div class="badge">Available for Front-End Projects & Roles</div>
+      <h1>Building Modern Web Experiences & <span>Digital Apps</span></h1>
+      <p>
+        Welcome to <strong>C-TECH Solutions</strong> — the digital store and showcase for my web applications, interactive dashboards, and UI projects.
+      </p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about">
+    <div class="container reveal">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="section-subtitle">Turning ideas into clean, responsive code.</p>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a passionate <strong>Front-End Web Developer</strong> focused on building fast, responsive, and user-friendly websites and dashboards using <strong>HTML, CSS, JavaScript, and React</strong>.
+          </p>
+          <p>
+            I am also actively expanding my skills into <strong>Back-End Web Development</strong> so I can build full-stack web applications from start to finish. This site serves as my living portfolio store where employers and clients can preview every project I launch.
+          </p>
+        </div>
+
+        <div class="skills-card">
+          <h3>Current Tech Stack</h3>
+          <div class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>React (Beginner level)</span>
+            <span>Responsive Design</span>
+            <span>Vercel Deployment</span>
+            <span>Netlify Deployment</span>
+            <span>Basic API Integration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section services">
+    <div class="container reveal">
+      <h2 class="section-title">What I <span>Do</span></h2>
+      <p class="section-subtitle">Services offered under C-TECH Solutions.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Responsive Websites</h3>
+          <p>Modern websites that look sharp and work smoothly on phones, tablets, and desktops.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3>Interactive Dashboards</h3>
+          <p>Dynamic front-end interfaces and web apps built with JavaScript and React.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚀</div>
+          <h3>Fast Deployment</h3>
+          <p>Clean codebases hosted on platforms like Vercel and Netlify for speed and reliability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO STORE SECTION ===== -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container reveal">
+      <h2 class="section-title">Portfolio <span>Store</span></h2>
+      <p class="section-subtitle">Browse my deployed websites and apps. Click any link below a card to launch the live site.</p>
+
+      <!-- Filter buttons (powered by JavaScript) -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Websites</button>
+        <button class="filter-btn" data-filter="app">Apps & Dashboards</button>
+      </div>
+
+      <!-- Cards are injected dynamically by script.js -->
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact">
+    <div class="container reveal">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <p class="section-subtitle">Have a role, project, or collaboration in mind? Send a message.</p>
+
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrpkokbg" method="POST">
+        <input type="text" id="name" name="name" placeholder="Your Name" required />
+        <input type="email" id="email" name="email" placeholder="Your Email" required />
+        <textarea id="message" name="message" rows="5" placeholder="Your Message..." required></textarea>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <strong>C-TECH Solutions</strong>. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
