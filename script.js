@@ -2,9 +2,17 @@
 // To add a new website or React app later, just copy one {...} block and paste it below!
 const projects = [
   {
+    title: "C-TECH Solutions Portfolio Store",
+    category: "web",
+    tag: "Website (Built with HTML, CSS & JavaScript)",
+    description: "One-page portfolio store with smooth navigation, dynamic project cards, and Formspree integration.",
+    image: "images/ctech-portfolio.png",
+    url: "https://ctech-portfolio.vercel.app/"
+  },
+  {
     title: "Charlito Hub Portfolio Website",
     category: "web",
-    tag: "Website",
+    tag: "Website (Built with HTML & CSS)",
     description: "A simple portfolio website built with HTML & CSS only and used for showcasing my web applications, interactive dashboards, and UI projects.",
     image: "images/my-first-portfolio-project.png",
     url: "https://charlito-hub.vercel.app/"
