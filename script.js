@@ -5,7 +5,7 @@ const projects = [
     title: "C-TECH Solutions Portfolio Store",
     category: "web",
     tag: "Website (Built with HTML, CSS & JavaScript)",
-    description: "One-page portfolio store with smooth navigation, dynamic project cards, and Formspree integration.",
+    description: "A one-page portfolio store with smooth navigation, dynamic project cards, and Formspree integration.",
     image: "images/ctech-portfolio.png",
     url: "https://ctech-portfolio.vercel.app/"
   },
