@@ -2,6 +2,14 @@
 // To add a new website or React app later, just copy one {...} block and paste it below!
 const projects = [
   {
+    title: "SkyCast Weather App",
+    category: "app",
+    tag: "Web App (Built with React, TailwindCSS & OpenWeather API)",
+    description:  "A responsive weather web application and dashboard UI with live Open-Meteo forecasts, an auto-rotating metric carousel, compact hourly cards, and a live map with radar controls.",
+    image: "images/skycast-app.png",
+    url: "https://skycast-universal.vercel.app/"
+  },
+  {
     title: "C-TECH Solutions Portfolio Store",
     category: "web",
     tag: "Website (Built with HTML, CSS & JavaScript)",
